@@ -25,7 +25,6 @@
         "color": "aqua"
       },
       "minecraft:rarity": "epic",
-      "minecraft:item_model": "godgear:god_trident",
       "minecraft:enchantments": {
         "minecraft:loyalty": 3,
         "minecraft:impaling": 5,

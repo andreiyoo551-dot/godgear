@@ -24,18 +24,42 @@
         "color": "gold"
       },
       "minecraft:rarity": "epic",
-      "minecraft:item_model": "godgear:god_chestplate",
       "minecraft:enchantments": {
         "minecraft:protection": 8,
         "minecraft:thorns": 3,
         "minecraft:unbreaking": 3,
         "minecraft:mending": 1
       },
-      "minecraft:equippable": {
-        "slot": "chest",
-        "asset_id": "godgear:god",
-        "equip_sound": "minecraft:item.armor.equip_netherite"
-      }
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "id": "minecraft:armor.chestplate",
+          "amount": 8,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "id": "minecraft:armor.chestplate",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:knockback_resistance",
+          "id": "minecraft:armor.chestplate",
+          "amount": 0.1,
+          "operation": "add_value",
+          "slot": "chest"
+        },
+        {
+          "type": "minecraft:max_health",
+          "id": "godgear:health",
+          "amount": 20,
+          "operation": "add_value",
+          "slot": "chest"
+        }
+      ]
     }
   }
 }

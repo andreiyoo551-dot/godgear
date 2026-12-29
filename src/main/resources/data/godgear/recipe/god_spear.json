@@ -23,7 +23,6 @@
         "color": "light_purple"
       },
       "minecraft:rarity": "epic",
-      "minecraft:item_model": "godgear:god_spear",
       "minecraft:enchantments": {
         "minecraft:lunge": 5,
         "minecraft:sharpness": 5,

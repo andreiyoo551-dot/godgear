@@ -22,7 +22,6 @@
         "color": "gold"
       },
       "minecraft:rarity": "epic",
-      "minecraft:item_model": "godgear:god_helmet",
       "minecraft:enchantments": {
         "minecraft:protection": 8,
         "minecraft:thorns": 3,
@@ -30,11 +29,6 @@
         "minecraft:mending": 1,
         "minecraft:respiration": 3,
         "minecraft:aqua_affinity": 1
-      },
-      "minecraft:equippable": {
-        "slot": "head",
-        "asset_id": "godgear:god",
-        "equip_sound": "minecraft:item.armor.equip_netherite"
       }
     }
   }

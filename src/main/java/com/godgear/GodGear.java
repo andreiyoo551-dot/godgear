@@ -2,6 +2,12 @@ package com.godgear;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.minecraft.core.Holder;
+import net.minecraft.world.effect.MobEffect;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.core.component.DataComponents;
@@ -37,6 +43,28 @@ public class GodGear implements ModInitializer {
         ServerLivingEntityEvents.AFTER_DAMAGE.register(
                 (entity, source, base, taken, blocked) -> { if (!blocked) strike(entity, source); });
         ServerLivingEntityEvents.AFTER_DEATH.register(GodGear::strike);
+        ServerTickEvents.END_SERVER_TICK.register(server -> {
+            for (ServerPlayer player : server.getPlayerList().getPlayers()) {
+                armorEffect(player, EquipmentSlot.FEET, "boots", MobEffects.SPEED, 0);
+                armorEffect(player, EquipmentSlot.LEGS, "leggings", MobEffects.FIRE_RESISTANCE, 0);
+                armorEffect(player, EquipmentSlot.HEAD, "helmet", MobEffects.STRENGTH, 1);
+            }
+        });
+    }
+
+    /** Infinite effect while the piece is worn, removed when it comes off. */
+    private static void armorEffect(ServerPlayer player, EquipmentSlot slot, String kind,
+                                    Holder<MobEffect> effect, int amplifier) {
+        MobEffectInstance current = player.getEffect(effect);
+        if (isGod(player.getItemBySlot(slot), kind)) {
+            if (current == null || !current.isInfiniteDuration()) {
+                player.addEffect(new MobEffectInstance(effect, MobEffectInstance.INFINITE_DURATION,
+                        amplifier, true, false, true));
+            }
+        } else if (current != null && current.isInfiniteDuration() && current.isAmbient()
+                && current.getAmplifier() == amplifier) {
+            player.removeEffect(effect);
+        }
     }
 
     /** Lightning when a thrown god trident or a riptide spin connects. */

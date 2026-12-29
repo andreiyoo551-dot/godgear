@@ -23,7 +23,6 @@
         "color": "gold"
       },
       "minecraft:rarity": "epic",
-      "minecraft:item_model": "godgear:god_boots",
       "minecraft:enchantments": {
         "minecraft:protection": 8,
         "minecraft:thorns": 3,
@@ -32,11 +31,6 @@
         "minecraft:feather_falling": 4,
         "minecraft:depth_strider": 3,
         "minecraft:soul_speed": 3
-      },
-      "minecraft:equippable": {
-        "slot": "feet",
-        "asset_id": "godgear:god",
-        "equip_sound": "minecraft:item.armor.equip_netherite"
       }
     }
   }

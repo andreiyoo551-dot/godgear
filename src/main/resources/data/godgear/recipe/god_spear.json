@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  S",
+    " N ",
+    "B  "
+  ],
+  "key": {
+    "S": "minecraft:nether_star",
+    "N": "minecraft:netherite_spear",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "minecraft:netherite_spear",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "godgear": "spear"
+      },
+      "minecraft:item_name": {
+        "text": "God Spear",
+        "color": "light_purple"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:item_model": "godgear:god_spear",
+      "minecraft:enchantments": {
+        "minecraft:lunge": 5,
+        "minecraft:sharpness": 5,
+        "minecraft:fire_aspect": 2,
+        "minecraft:looting": 3,
+        "minecraft:knockback": 2,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1
+      }
+    }
+  }
+}

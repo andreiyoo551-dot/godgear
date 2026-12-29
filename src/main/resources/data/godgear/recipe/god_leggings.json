@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ESE",
+    "ELE",
+    "E E"
+  ],
+  "key": {
+    "E": "minecraft:echo_shard",
+    "S": "minecraft:nether_star",
+    "L": "minecraft:netherite_leggings"
+  },
+  "result": {
+    "id": "minecraft:netherite_leggings",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "godgear": "leggings"
+      },
+      "minecraft:item_name": {
+        "text": "God Leggings",
+        "color": "gold"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:item_model": "godgear:god_leggings",
+      "minecraft:enchantments": {
+        "minecraft:protection": 8,
+        "minecraft:thorns": 3,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:swift_sneak": 3
+      },
+      "minecraft:equippable": {
+        "slot": "legs",
+        "asset_id": "godgear:god",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GSG",
+    "GHG"
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "S": "minecraft:nether_star",
+    "H": "minecraft:netherite_helmet"
+  },
+  "result": {
+    "id": "minecraft:netherite_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "godgear": "helmet"
+      },
+      "minecraft:item_name": {
+        "text": "God Helmet",
+        "color": "gold"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:item_model": "godgear:god_helmet",
+      "minecraft:enchantments": {
+        "minecraft:protection": 8,
+        "minecraft:thorns": 3,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1,
+        "minecraft:respiration": 3,
+        "minecraft:aqua_affinity": 1
+      },
+      "minecraft:equippable": {
+        "slot": "head",
+        "asset_id": "godgear:god",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      }
+    }
+  }
+}

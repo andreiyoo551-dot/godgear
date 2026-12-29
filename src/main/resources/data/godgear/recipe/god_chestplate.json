@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ASA",
+    "DCD",
+    "DDD"
+  ],
+  "key": {
+    "A": "minecraft:enchanted_golden_apple",
+    "S": "minecraft:nether_star",
+    "C": "minecraft:netherite_chestplate",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "minecraft:netherite_chestplate",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "godgear": "chestplate"
+      },
+      "minecraft:item_name": {
+        "text": "God Chestplate",
+        "color": "gold"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:item_model": "godgear:god_chestplate",
+      "minecraft:enchantments": {
+        "minecraft:protection": 8,
+        "minecraft:thorns": 3,
+        "minecraft:unbreaking": 3,
+        "minecraft:mending": 1
+      },
+      "minecraft:equippable": {
+        "slot": "chest",
+        "asset_id": "godgear:god",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      }
+    }
+  }
+}
